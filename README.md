@@ -43,6 +43,7 @@ En esta sesión vemos cómo construir **agentes de negocio sobre Dynamics 365** 
 ### Anuncios de Microsoft
 - [Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot](https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/) · 17/11/2026
 - [Delivering the next wave of agentic business processes in Dynamics 365](https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/) · 09/12/2026
+- [New and improved: MCP apps, msagent CLI and other agent capabilities in Copilot Studio](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/) · 12/2026
 - [What's new in Work IQ at Ignite 2026](https://techcommunity.microsoft.com/blog/microsoft_365blog/whats-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/4572219)
 
 ### Sesiones de Microsoft Ignite 2026
@@ -58,9 +59,9 @@ En esta sesión vemos cómo construir **agentes de negocio sobre Dynamics 365** 
 
 ## 👩‍💻 Sobre la ponente
 
-**Marcela Bordolini Meler**, Microsoft MVP · Business Applications. Ingeniera informática con más de 20 años liderando proyectos CRM/ERP, adopción digital y gestión del cambio con Dynamics 365 y Power Platform. Profesora de Tecnología e Informática.
+**Marcela Bordolini Meler**, Microsoft MVP · Business Applications. Ingeniera informática con más de 20 años liderando proyectos CRM/ERP, adopción digital y gestión del cambio con Dynamics 365 y Power Platform. Profesora de Tecnología e Informática, dedicada también al mentoring y coaching de profesionales tecnológicos.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/marcela-bordolini-meler-b107b77/)
+🔗 [LinkedIn](https://www.linkedin.com/in/marcela-bordolini-meler-b107b77/) · 🌐 [marcelabordolini.com](https://marcelabordolini.com)
 
 ---
 
